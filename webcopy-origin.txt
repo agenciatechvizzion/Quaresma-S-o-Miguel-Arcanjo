@@ -1,0 +1,168 @@
+Uri: https://fonts.googleapis.com/css2?family=Open+Sans:wght%40300%3B400%3B600%3B700%3B800&display=swap
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\s\opensans\v43\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4n.ttf
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\s\opensans\v43\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4n.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4n.ttf
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\s\opensans\v43\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4n.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4n.ttf
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\s\opensans\v43\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4n.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\s\opensans\v43\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf
+Content Type: font/ttf
+
+Uri: https://living-colt.10web.cloud/
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\index.htm
+Content Type: text/html
+
+Uri: https://living-colt.10web.cloud/comments/feed/
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\comments\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://living-colt.10web.cloud/feed/
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://living-colt.10web.cloud/wp-content/cache/tw_optimize/css/two_front_page_aggregated_5031697833a1b266bf9fe4d7a52cf38e_delay.min.css?date=1755093696
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\cache\tw_optimize\css\two_front_page_aggregated_5031697833a1b266bf9fe4d7a52cf38e_delay.min.css
+Content Type: text/css
+
+Uri: https://living-colt.10web.cloud/wp-content/plugins/tenweb-builder/assets/common/fonts/twbb-icons.svg?ou5en0
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\plugins\tenweb-builder\assets\common\fonts\twbb-icons.svg
+Content Type: image/svg+xml
+
+Uri: https://living-colt.10web.cloud/wp-content/plugins/tenweb-builder/assets/common/fonts/twbb-icons.ttf?ou5en0
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\plugins\tenweb-builder\assets\common\fonts\twbb-icons.ttf
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/plugins/tenweb-builder/assets/common/fonts/twbb-icons.woff?ou5en0
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\plugins\tenweb-builder\assets\common\fonts\twbb-icons.woff
+Content Type: application/font-woff
+
+Uri: https://living-colt.10web.cloud/wp-content/plugins/tenweb-speed-optimizer/includes/external/js/vanilla-lazyload/lazyload.min.js
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\plugins\tenweb-speed-optimizer\includes\external\js\vanilla-lazyload\lazyload.min.js
+Content Type: application/javascript
+
+Uri: https://living-colt.10web.cloud/wp-content/plugins/tenweb-speed-optimizer/includes/external/js/vanilla-lazyload/two_bg_vanilla.js
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\plugins\tenweb-speed-optimizer\includes\external\js\vanilla-lazyload\two_bg_vanilla.js
+Content Type: application/javascript
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/2025/08/cropped-3bdcde1646bd39080cceb7beec6ea784-180x180.jpg
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\2025\08\cropped-3bdcde1646bd39080cceb7beec6ea784-180x180.jpg
+Content Type: image/jpeg
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/2025/08/cropped-3bdcde1646bd39080cceb7beec6ea784-192x192.jpg
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\2025\08\cropped-3bdcde1646bd39080cceb7beec6ea784-192x192.jpg
+Content Type: image/jpeg
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/2025/08/cropped-3bdcde1646bd39080cceb7beec6ea784-32x32.jpg
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\2025\08\cropped-3bdcde1646bd39080cceb7beec6ea784-32x32.jpg
+Content Type: image/jpeg
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/2025/08/sao-miguel-hero-BOYixSw_.jpg
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\2025\08\sao-miguel-hero-BOYixSw_.jpg
+Content Type: image/jpeg
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-0585f5a7.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-0585f5a7.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-1dba1bc2.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-1dba1bc2.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-20c48c4e.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-20c48c4e.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-244686ad.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-244686ad.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-31b09f96.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-31b09f96.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-3603e9b2.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-3603e9b2.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-41d25e69.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-41d25e69.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-58e5057a.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-58e5057a.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-60dc2a88.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-60dc2a88.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-6fa0783f.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-6fa0783f.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-88769a1e.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-88769a1e.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-a1dc56af.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-a1dc56af.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-aa47213c.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-aa47213c.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-b8c55b0e.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-b8c55b0e.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-bf5e5259.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-bf5e5259.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-c012394d.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-c012394d.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-c4482425.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-c4482425.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-content/uploads/elementor/google-fonts/fonts/roboto-fb5169d9.woff2
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-content\uploads\elementor\google-fonts\fonts\roboto-fb5169d9.woff2
+Content Type: application/octet-stream
+
+Uri: https://living-colt.10web.cloud/wp-json/
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://living-colt.10web.cloud/wp-json/oembed/1.0/embed?url=https:%2F%2Fliving-colt.10web.cloud%2F
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://living-colt.10web.cloud/wp-json/oembed/1.0/embed?url=https:%2F%2Fliving-colt.10web.cloud%2F&format=xml
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://living-colt.10web.cloud/wp-json/wp/v2/pages/57
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\wp-json\wp\v2\pages\57
+Content Type: application/json
+
+Uri: https://living-colt.10web.cloud/xmlrpc.php?rsd
+File Name: C:\Downloaded Web Sites\living-colt.10web.cloud\xmlrpc.php
+Content Type: application/octet-stream
+
